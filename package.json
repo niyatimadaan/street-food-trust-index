@@ -1,0 +1,35 @@
+{
+  "name": "street-food-trust-index",
+  "version": "1.0.0",
+  "description": "A knowledge-based advisory system for evaluating street food stalls in Delhi",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "dev": "ts-node src/dev.ts",
+    "server": "ts-node src/server.ts",
+    "start": "npm run server"
+  },
+  "keywords": [
+    "street-food",
+    "delhi",
+    "food-safety",
+    "advisory"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "fast-check": "^3.15.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
